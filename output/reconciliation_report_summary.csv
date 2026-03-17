@@ -1,0 +1,9 @@
+metric,value
+snapshot_1_row_count,75
+snapshot_2_row_count,79
+items_in_both,73
+quantity_changed,71
+quantity_unchanged,2
+only_in_snapshot_1,2
+only_in_snapshot_2,5
+data_quality_issue_count,18

@@ -1,0 +1,81 @@
+sku,normalized_sku,status,quantity_before,quantity_after,quantity_delta,raw_skus_before,raw_skus_after,names_before,names_after,locations_before,locations_after,snapshot_1_lines,snapshot_2_lines
+SKU-001,SKU001,changed,150,145,-5,SKU-001,SKU-001,Widget A,Widget A,Warehouse A,Warehouse A,2,2
+SKU-002,SKU002,changed,75,70,-5,SKU-002,SKU-002,Widget B,Widget B,Warehouse A,Warehouse A,3,3
+SKU-003,SKU003,changed,200,185,-15,SKU-003,SKU-003,Gadget Pro,Gadget Pro,Warehouse B,Warehouse B,4,4
+SKU-004,SKU004,changed,50,48,-2,SKU-004,SKU-004,Gadget Lite,Gadget Lite,Warehouse A,Warehouse A,5,5
+SKU-005,SKU005,changed,500,480,-20,SKU-005,SKU005,Connector Cable 6ft,Connector Cable 6ft,Warehouse C,Warehouse C,6,6
+SKU-006,SKU006,unchanged,350,350,0,SKU-006,SKU-006,Connector Cable 10ft,Connector Cable 10ft,Warehouse C,Warehouse C,7,7
+SKU-007,SKU007,unchanged,80,80,0,SKU-007,SKU-007,Power Supply Unit,Power Supply Unit,Warehouse A,Warehouse A,8,8
+SKU-008,SKU008,changed,45,42,-3,SKU-008,sku-008,Power Supply Unit Pro,Power Supply Unit Pro,Warehouse A,Warehouse A,9,9
+SKU-009,SKU009,changed,1000,975,-25,SKU-009,SKU-009,Mounting Bracket Small,Mounting Bracket Small,Warehouse B,Warehouse B,10,10
+SKU-010,SKU010,changed,750,720,-30,SKU-010,SKU-010,Mounting Bracket Large,Mounting Bracket Large,Warehouse B,Warehouse B,11,11
+SKU-011,SKU011,changed,120,115,-5,SKU-011,SKU-011,LED Panel 12x12,LED Panel 12x12,Warehouse A,Warehouse A,12,12
+SKU-012,SKU012,changed,90,85,-5,SKU-012,SKU-012,LED Panel 24x24,LED Panel 24x24,Warehouse A,Warehouse A,13,13
+SKU-013,SKU013,changed,2000,1850,-150,SKU-013,SKU-013,Thermal Paste Tube,Thermal Paste Tube,Warehouse C,Warehouse C,14,14
+SKU-014,SKU014,changed,300,290,-10,SKU-014,SKU-014,Cooling Fan 80mm,Cooling Fan 80mm,Warehouse B,Warehouse B,15,15
+SKU-015,SKU015,changed,250,245,-5,SKU-015,SKU-015,Cooling Fan 120mm,Cooling Fan 120mm,Warehouse B,Warehouse B,16,16
+SKU-016,SKU016,changed,180,165,-15,SKU-016,SKU-016,USB Hub 4-Port,USB Hub 4-Port,Warehouse A,Warehouse A,17,17
+SKU-017,SKU017,changed,95,88,-7,SKU-017,SKU-017,USB Hub 7-Port,USB Hub 7-Port,Warehouse A,Warehouse A,18,18
+SKU-018,SKU018,changed,800,750,-50,SKU-018,SKU018,Ethernet Cable Cat5,Ethernet Cable Cat5,Warehouse C,Warehouse C,19,19
+SKU-019,SKU019,changed,600,580,-20,SKU-019,SKU-019,Ethernet Cable Cat6,Ethernet Cable Cat6,Warehouse C,Warehouse C,20,20
+SKU-020,SKU020,changed,400,390,-10,SKU-020,SKU-020,Ethernet Cable Cat6a,Ethernet Cable Cat6a,Warehouse C,Warehouse C,21,21
+SKU-021,SKU021,changed,450,425,-25,SKU-021,SKU-021,HDMI Cable 3ft,HDMI Cable 3ft,Warehouse A,Warehouse A,22,22
+SKU-022,SKU022,changed,380,365,-15,SKU-022,SKU-022,HDMI Cable 6ft,HDMI Cable 6ft,Warehouse A,Warehouse A,23,23
+SKU-023,SKU023,changed,220,210,-10,SKU-023,SKU-023,HDMI Cable 10ft,HDMI Cable 10ft,Warehouse A,Warehouse A,24,24
+SKU-024,SKU024,changed,175,170,-5,SKU-024,SKU-024,DisplayPort Cable,DisplayPort Cable,Warehouse A,Warehouse A,25,25
+SKU-027,SKU027,changed,600,575,-25,SKU-027,SKU-027,Audio Cable 3.5mm,Audio Cable 3.5mm,Warehouse C,Warehouse C,28,26
+SKU-028,SKU028,changed,400,385,-15,SKU-028,SKU-028,Audio Cable RCA,Audio Cable RCA,Warehouse C,Warehouse C,29,27
+SKU-029,SKU029,changed,150,145,-5,SKU-029,SKU-029,Optical Audio Cable,Optical Audio Cable,Warehouse C,Warehouse C,30,28
+SKU-030,SKU030,changed,200,188,-12,SKU-030,SKU-030,Surge Protector 6-Outlet,Surge Protector 6-Outlet,Warehouse A,Warehouse A,31,29
+SKU-031,SKU031,changed,120,112,-8,SKU-031,SKU-031,Surge Protector 12-Outlet,Surge Protector 12-Outlet,Warehouse A,Warehouse A,32,30
+SKU-032,SKU032,changed,300,285,-15,SKU-032,SKU-032,Extension Cord 10ft,Extension Cord 10ft,Warehouse B,Warehouse B,33,31
+SKU-033,SKU033,changed,180,172,-8,SKU-033,SKU-033,Extension Cord 25ft,Extension Cord 25ft,Warehouse B,Warehouse B,34,32
+SKU-034,SKU034,changed,250,240,-10,SKU-034,SKU-034,Power Strip,Power Strip,Warehouse A,Warehouse A,35,33
+SKU-035,SKU035,changed,1500,1420,-80,SKU-035,SKU-035,Cable Ties 100pk,Cable Ties 100pk,Warehouse C,Warehouse C,36,34
+SKU-036,SKU036,changed,400,385,-15,SKU-036,SKU-036,Cable Ties 500pk,Cable Ties 500pk,Warehouse C,Warehouse C,37,35
+SKU-037,SKU037,changed,800,765,-35,SKU-037,SKU-037,Velcro Straps 50pk,Velcro Straps 50pk,Warehouse C,Warehouse C,38,36
+SKU-038,SKU038,changed,25,22,-3,SKU-038,SKU-038,Label Maker,Label Maker,Warehouse A,Warehouse A,39,37
+SKU-039,SKU039,changed,200,185,-15,SKU-039,SKU-039,Label Tape,Label Tape,Warehouse A,Warehouse A,40,38
+SKU-040,SKU040,changed,150,142,-8,SKU-040,SKU-040,Screwdriver Set,Screwdriver Set,Warehouse B,Warehouse B,41,39
+SKU-041,SKU041,changed,100,95,-5,SKU-041,SKU-041,Precision Screwdriver Set,Precision Screwdriver Set,Warehouse B,Warehouse B,42,40
+SKU-042,SKU042,changed,75,70,-5,SKU-042,SKU-042,Wire Stripper,Wire Stripper,Warehouse B,Warehouse B,43,41
+SKU-043,SKU043,changed,60,58,-2,SKU-043,SKU-043,Crimping Tool,Crimping Tool,Warehouse B,Warehouse B,44,42
+SKU-044,SKU044,changed,40,35,-5,SKU-044,SKU-044,Multimeter Basic,Multimeter Basic,Warehouse A,Warehouse A,45,43
+SKU-045,SKU045,changed,25,18,-7,SKU-045,SKU-045,Multimeter Pro,Multimeter Pro | Multimeter Professional,Warehouse A,Warehouse A | Warehouse B,46,44 | 54
+SKU-046,SKU046,changed,35,32,-3,SKU-046,SKU-046,Soldering Iron,Soldering Iron,Warehouse B,Warehouse B,47,45
+SKU-047,SKU047,changed,300,280,-20,SKU-047,SKU-047,Solder Wire,Solder Wire,Warehouse B,Warehouse B,48,46
+SKU-048,SKU048,changed,500,475,-25,SKU-048,SKU-048,Heat Shrink Tubing,Heat Shrink Tubing,Warehouse C,Warehouse C,49,47
+SKU-049,SKU049,changed,800,760,-40,SKU-049,SKU-049,Electrical Tape,Electrical Tape,Warehouse C,Warehouse C,50,48
+SKU-050,SKU050,changed,200,190,-10,SKU-050,SKU-050,Anti-Static Wrist Strap,Anti-Static Wrist Strap,Warehouse A,Warehouse A,51,49
+SKU-051,SKU051,changed,50,48,-2,SKU-051,SKU-051,Anti-Static Mat,Anti-Static Mat,Warehouse A,Warehouse A,52,50
+SKU-052,SKU052,changed,400,375,-25,SKU-052,SKU-052,Compressed Air Can,Compressed Air Can,Warehouse C,Warehouse C,53,51
+SKU-053,SKU053,changed,150,140,-10,SKU-053,SKU-053,Isopropyl Alcohol 99%,Isopropyl Alcohol 99%,Warehouse C,Warehouse C,54,52
+SKU-054,SKU054,changed,300,285,-15,SKU-054,SKU-054,Microfiber Cloth 10pk,Microfiber Cloth 10pk,Warehouse C,Warehouse C,55,53
+SKU-055,SKU055,changed,250,235,-15,SKU-055,SKU-055,Screen Cleaner,Screen Cleaner,Warehouse C,Warehouse C,56,55
+SKU-056,SKU056,changed,180,168,-12,SKU-056,SKU-056,Keyboard Cleaner Gel,Keyboard Cleaner Gel,Warehouse C,Warehouse C,57,56
+SKU-057,SKU057,changed,45,42,-3,SKU-057,SKU-057,Monitor Stand,Monitor Stand,Warehouse A,Warehouse A,58,57
+SKU-058,SKU058,changed,60,58,-2,SKU-058,SKU-058,Laptop Stand,Laptop Stand,Warehouse A,Warehouse A,59,58
+SKU-059,SKU059,changed,80,75,-5,SKU-059,SKU-059,Tablet Stand,Tablet Stand,Warehouse A,Warehouse A,60,59
+SKU-060,SKU060,changed,120,115,-5,SKU-060,SKU-060,Phone Stand,Phone Stand,Warehouse A,Warehouse A,61,60
+SKU-061,SKU061,changed,90,85,-5,SKU-061,SKU-061,Desk Organizer,Desk Organizer,Warehouse B,Warehouse B,62,61
+SKU-062,SKU062,changed,110,105,-5,SKU-062,SKU-062,Cable Management Box,Cable Management Box,Warehouse B,Warehouse B,63,62
+SKU-063,SKU063,changed,200,192,-8,SKU-063,SKU-063,Headphone Hook,Headphone Hook,Warehouse B,Warehouse B,64,63
+SKU-064,SKU064,changed,75,72,-3,SKU-064,SKU-064,Webcam Mount,Webcam Mount,Warehouse A,Warehouse A,65,64
+SKU-065,SKU065,changed,40,38,-2,SKU-065,SKU-065,Ring Light 10in,Ring Light 10in,Warehouse A,Warehouse A,66,65
+SKU-066,SKU066,changed,25,22,-3,SKU-066,SKU-066,Ring Light 18in,Ring Light 18in,Warehouse A,Warehouse A,67,66
+SKU-067,SKU067,changed,55,52,-3,SKU-067,SKU-067,Tripod Small,Tripod Small,Warehouse B,Warehouse B,68,67
+SKU-068,SKU068,changed,35,33,-2,SKU-068,SKU-068,Tripod Large,Tripod Large,Warehouse B,Warehouse B,69,68
+SKU-069,SKU069,changed,20,18,-2,SKU-069,SKU-069,Green Screen,Green Screen,Warehouse A,Warehouse A,70,69
+SKU-070,SKU070,changed,15,12,-3,SKU-070,SKU-070,Backdrop Stand,Backdrop Stand,Warehouse A,Warehouse A,71,70
+SKU-071,SKU071,changed,30,28,-2,SKU-071,SKU-071,USB Microphone,USB Microphone,Warehouse A,Warehouse A,72,71
+SKU-072,SKU072,changed,20,18,-2,SKU-072,SKU-072,XLR Microphone,XLR Microphone,Warehouse A,Warehouse A,73,72
+SKU-073,SKU073,changed,100,95,-5,SKU-073,SKU-073,Pop Filter,Pop Filter,Warehouse B,Warehouse B,74,73
+SKU-074,SKU074,changed,45,42,-3,SKU-074,SKU-074,Boom Arm,Boom Arm,Warehouse B,Warehouse B,75,74
+SKU-075,SKU075,changed,40,38,-2,SKU-075,SKU-075,Shock Mount,Shock Mount,Warehouse B,Warehouse B,76,75
+SKU-025,SKU025,removed,50,,,SKU-025,,VGA Cable,,Warehouse B,,26,
+SKU-026,SKU026,removed,35,,,SKU-026,,DVI Cable,,Warehouse B,,27,
+SKU-076,SKU076,added,,15,,,SKU-076,,Stream Deck Mini,,Warehouse A,,76
+SKU-077,SKU077,added,,8,,,SKU-077,,Stream Deck XL,,Warehouse A,,77
+SKU-078,SKU078,added,,12,,,SKU-078,,Capture Card,,Warehouse A,,78
+SKU-079,SKU079,added,,45,,,SKU-079,,USB-C Hub,,Warehouse A,,79
+SKU-080,SKU080,added,,30,,,SKU-080,,Thunderbolt Cable,,Warehouse A,,80
