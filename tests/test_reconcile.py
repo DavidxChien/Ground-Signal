@@ -136,6 +136,7 @@ class ReconcileTests(unittest.TestCase):
                 {
                     "sku",
                     "status",
+                    "category",
                     "item_name",
                     "quantity_pre",
                     "quantity_cur",
@@ -148,6 +149,7 @@ class ReconcileTests(unittest.TestCase):
                 },
             )
             self.assertEqual(rows_by_sku["SKU-001"]["status"], "Quantity Decreased")
+            self.assertEqual(rows_by_sku["SKU-001"]["category"], "General Hardware")
             self.assertEqual(rows_by_sku["SKU-001"]["quantity_delta"], "-1")
             self.assertEqual(rows_by_sku["SKU-002"]["status"], "Removed")
             self.assertEqual(rows_by_sku["SKU-003"]["status"], "New Item")
@@ -165,6 +167,8 @@ class ReconcileTests(unittest.TestCase):
             self.assertEqual(summary[("Decision / Assumption", "SKU Matching")], "Used a normalized SKU key that removes punctuation and standardizes casing so format variants like SKU-005 and SKU005 reconcile to the same item.")
             self.assertEqual(summary[("Findings", "Matched Items")], "1")
             self.assertEqual(summary[("Findings", "Quantity Decreased")], "1")
+            self.assertEqual(summary[("Category Insight", "Largest Net Quantity Change")], "General Hardware (-1 units)")
+            self.assertEqual(summary[("Warehouse Insight", "Largest Net Quantity Change")], "Warehouse A (-1 units)")
 
             with (tmp_path / "report_data_quality_issues.csv").open(newline="", encoding="utf-8") as handle:
                 issue_rows = list(csv.DictReader(handle))

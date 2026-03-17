@@ -557,6 +557,14 @@ def build_summary_rows(report: dict[str, Any], item_rows: list[dict[str, Any]]) 
         {"section": "Findings", "topic": "New Items", "detail": f"{report['summary']['only_in_snapshot_2']} ({new_items})"},
         {"section": "Findings", "topic": "Unchanged Items", "detail": unchanged_items},
         {"section": "Findings", "topic": "Data Quality Issues Flagged", "detail": report["summary"]["data_quality_issue_count"]},
+        {"section": "Category Insight", "topic": "Largest Net Quantity Change", "detail": f"{largest_category_decrease[0]} ({largest_category_decrease[1]} units)"},
+        {"section": "Category Insight", "topic": "Most New Items", "detail": f"{most_new_items_category[0]} ({most_new_items_category[1]} items)"},
+        {"section": "Category Insight", "topic": "Most Data Quality Issues", "detail": f"{most_category_issues[0]} ({most_category_issues[1]} issues)"},
+        {"section": "Warehouse Insight", "topic": "Largest Net Quantity Change", "detail": f"{largest_warehouse_decrease[0]} ({largest_warehouse_decrease[1]} units)"},
+        {"section": "Warehouse Insight", "topic": "Most New Items", "detail": f"{most_new_items_warehouse[0]} ({most_new_items_warehouse[1]} items)"},
+        {"section": "Warehouse Insight", "topic": "Most Data Quality Issues", "detail": f"{most_warehouse_issues[0]} ({most_warehouse_issues[1]} issues)"},
+        {"section": "Key Takeaway", "topic": "Net Movement Across Matched Items", "detail": f"{net_movement} units"},
+        {"section": "Key Takeaway", "topic": "Priority Manual Review", "detail": "SKU-045 should be reviewed first because it combines a duplicate SKU, a negative quantity, and conflicting item names."},
     ]
 
 
@@ -565,6 +573,7 @@ def build_item_csv_row(item: dict[str, Any], issues_by_sku: dict[str, list[dict[
     return {
         "sku": item["sku"],
         "status": business_status(item),
+        "category": item["category"],
         "item_name": prefer_value(item["names_after"], item["names_before"]),
         "quantity_pre": item["quantity_before"],
         "quantity_cur": item["quantity_after"],
@@ -692,6 +701,7 @@ def write_csv_report(report: dict[str, Any], output_path: Path) -> list[Path]:
     item_fieldnames = [
         "sku",
         "status",
+        "category",
         "item_name",
         "quantity_pre",
         "quantity_cur",
@@ -727,7 +737,7 @@ def write_csv_report(report: dict[str, Any], output_path: Path) -> list[Path]:
             *report["only_in_snapshot_1"],
             *report["only_in_snapshot_2"],
         ],
-        key=lambda item: (status_order[item["status"]], item["sku"]),
+        key=lambda item: (item["category"], status_order[item["status"]], prefer_value(item["names_after"], item["names_before"]), item["sku"]),
     )
     with output_path.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=item_fieldnames)

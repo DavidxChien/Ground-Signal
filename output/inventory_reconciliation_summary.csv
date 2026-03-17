@@ -13,3 +13,11 @@ Findings,Removed Items,"2 (SKU-025, SKU-026)"
 Findings,New Items,"5 (SKU-076, SKU-077, SKU-078, SKU-079, SKU-080)"
 Findings,Unchanged Items,"SKU-006, SKU-007"
 Findings,Data Quality Issues Flagged,18
+Category Insight,Largest Net Quantity Change,Cables & Connectivity (-200 units)
+Category Insight,Most New Items,Audio & Streaming (3 items)
+Category Insight,Most Data Quality Issues,Cables & Connectivity (5 issues)
+Warehouse Insight,Largest Net Quantity Change,Warehouse C (-567 units)
+Warehouse Insight,Most New Items,Warehouse A (5 items)
+Warehouse Insight,Most Data Quality Issues,Warehouse C (6 issues)
+Key Takeaway,Net Movement Across Matched Items,-957 units
+Key Takeaway,Priority Manual Review,"SKU-045 should be reviewed first because it combines a duplicate SKU, a negative quantity, and conflicting item names."

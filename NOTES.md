@@ -12,6 +12,7 @@ The largest structural issue is schema drift between snapshots: snapshot 1 uses 
 
 At the report level, the reconciliation found 73 matched items, 71 quantity decreases, 2 unchanged items, 2 removed items (`SKU-025`, `SKU-026`), and 5 new items (`SKU-076` through `SKU-080`). The unchanged matched items are `SKU-006` and `SKU-007`.
 
+The category and warehouse cuts add a little more context. `Cables & Connectivity` had the largest net quantity decrease at `-200` units, while `Audio & Streaming` accounted for the most newly added items with 3 new SKUs. `Warehouse C` showed the largest net quantity decrease at `-567` units and also had the highest concentration of data quality issues in this sample. The clearest manual-review candidate is `SKU-045`, which combines duplicate rows, a negative quantity, multiple warehouses, and conflicting item names.
 
 ## How I Approached The Problem
 
