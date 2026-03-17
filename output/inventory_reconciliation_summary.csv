@@ -1,0 +1,15 @@
+section,topic,detail
+Approach,Method,"Normalized both snapshots to a shared schema, matched records on normalized SKU, then compared quantity, item name, and location across the two dates."
+Approach,Output Design,"Separated the deliverables into one stakeholder-friendly reconciliation report, one summary file, and one dedicated data quality log."
+Decision / Assumption,SKU Matching,Used a normalized SKU key that removes punctuation and standardizes casing so format variants like SKU-005 and SKU005 reconcile to the same item.
+Decision / Assumption,Duplicate Handling,"Aggregated duplicate rows within a snapshot into one item total, but still flagged the duplicate rows as data quality issues instead of ignoring them."
+Decision / Assumption,Quantity Handling,Parsed decimal-formatted quantities as numeric values and treated blank or invalid quantities as quality issues rather than forcing them into totals.
+Decision / Assumption,Location Handling,Displayed a single location column in the main report and used a separate note field when the location changed between snapshots.
+Findings,Matched Items,73
+Findings,Quantity Increased,0
+Findings,Quantity Decreased,71
+Findings,No Change,2
+Findings,Removed Items,"2 (SKU-025, SKU-026)"
+Findings,New Items,"5 (SKU-076, SKU-077, SKU-078, SKU-079, SKU-080)"
+Findings,Unchanged Items,"SKU-006, SKU-007"
+Findings,Data Quality Issues Flagged,18

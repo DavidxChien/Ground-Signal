@@ -1,0 +1,19 @@
+type,severity,snapshot,sku,raw_skus,line_numbers,issue,details
+Item Name Mismatch,warning,,SKU-045,"SKU-045, SKU-045",,Product names differ across snapshots for the same normalized SKU.,"snapshot 1 names: Multimeter Pro; snapshot 2 names: Multimeter Pro, Multimeter Professional"
+Schema Difference,warning,,,,,The snapshots use different column names and required schema normalization.,"snapshot 1 headers: sku, name, quantity, location, last_counted; snapshot 2 headers: sku, product_name, qty, warehouse, updated_at"
+SKU Format Difference,warning,,SKU-005,"SKU-005, SKU005",,The same normalized SKU appears with different raw SKU formats across snapshots.,snapshot 1 raw skus: SKU-005; snapshot 2 raw skus: SKU005
+SKU Format Difference,warning,,SKU-008,"SKU-008, sku-008",,The same normalized SKU appears with different raw SKU formats across snapshots.,snapshot 1 raw skus: SKU-008; snapshot 2 raw skus: sku-008
+SKU Format Difference,warning,,SKU-018,"SKU-018, SKU018",,The same normalized SKU appears with different raw SKU formats across snapshots.,snapshot 1 raw skus: SKU-018; snapshot 2 raw skus: SKU018
+Item Name Whitespace,warning,Snapshot 1,SKU-035,SKU-035,36,Product name contains extra whitespace and was normalized for comparison.,raw name: Cable Ties 100pk ; normalized name: Cable Ties 100pk
+Item Name Whitespace,warning,Snapshot 1,SKU-052,SKU-052,53,Product name contains extra whitespace and was normalized for comparison.,raw name:  Compressed Air Can; normalized name: Compressed Air Can
+Conflicting Product Names,warning,Snapshot 2,SKU-045,"SKU-045, SKU-045","44, 54",Rows with the same normalized SKU use different product names.,"names: Multimeter Pro, Multimeter Professional"
+Duplicate SKU,warning,Snapshot 2,SKU-045,"SKU-045, SKU-045","44, 54",Multiple rows share the same normalized SKU; quantities were aggregated.,
+Negative Quantity,warning,Snapshot 2,SKU-045,SKU-045,54,Quantity is negative.,parsed quantity: -5
+Decimal Quantity Format,warning,Snapshot 2,SKU-002,SKU-002,3,Quantity is stored as a decimal-formatted string.,raw quantity: 70.0; parsed quantity: 70
+Decimal Quantity Format,warning,Snapshot 2,SKU-007,SKU-007,8,Quantity is stored as a decimal-formatted string.,raw quantity: 80.00; parsed quantity: 80
+Non-Standard SKU Format,warning,Snapshot 2,SKU-005,SKU005,6,SKU format differs from the canonical normalized display format.,canonical sku: SKU-005
+Non-Standard SKU Format,warning,Snapshot 2,SKU-008,sku-008,9,SKU format differs from the canonical normalized display format.,canonical sku: SKU-008
+Non-Standard SKU Format,warning,Snapshot 2,SKU-018,SKU018,19,SKU format differs from the canonical normalized display format.,canonical sku: SKU-018
+Item Name Whitespace,warning,Snapshot 2,SKU-002,SKU-002,3,Product name contains extra whitespace and was normalized for comparison.,raw name:  Widget B; normalized name: Widget B
+Item Name Whitespace,warning,Snapshot 2,SKU-010,SKU-010,11,Product name contains extra whitespace and was normalized for comparison.,raw name: Mounting Bracket Large ; normalized name: Mounting Bracket Large
+Item Name Whitespace,warning,Snapshot 2,SKU-021,SKU-021,22,Product name contains extra whitespace and was normalized for comparison.,raw name:  HDMI Cable 3ft ; normalized name: HDMI Cable 3ft
